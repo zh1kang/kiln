@@ -1,0 +1,90 @@
+[
+  {
+    "policy": "kl_greedy",
+    "wire_format": "V1_SOA_I32_F16",
+    "topk_ms": 41.295,
+    "alloc_ms": 0.756,
+    "pack_ms": 0.129,
+    "total_ms": 42.071,
+    "peak_vram_mb": 970.9,
+    "slab_mb": 1.639,
+    "compression_x": 1519.2
+  },
+  {
+    "policy": "kl_greedy",
+    "wire_format": "V2_PACKED_U32",
+    "topk_ms": 41.487,
+    "alloc_ms": 0.746,
+    "pack_ms": 0.115,
+    "total_ms": 41.84,
+    "peak_vram_mb": 969.0,
+    "slab_mb": 1.114,
+    "compression_x": 2234.1
+  },
+  {
+    "policy": "mass_threshold",
+    "wire_format": "V1_SOA_I32_F16",
+    "topk_ms": 41.578,
+    "alloc_ms": 0.359,
+    "pack_ms": 0.121,
+    "total_ms": 41.492,
+    "peak_vram_mb": 970.9,
+    "slab_mb": 1.639,
+    "compression_x": 1519.2
+  },
+  {
+    "policy": "mass_threshold",
+    "wire_format": "V2_PACKED_U32",
+    "topk_ms": 41.591,
+    "alloc_ms": 0.359,
+    "pack_ms": 0.115,
+    "total_ms": 41.633,
+    "peak_vram_mb": 969.9,
+    "slab_mb": 1.114,
+    "compression_x": 2234.1
+  },
+  {
+    "policy": "nucleus_budget",
+    "wire_format": "V1_SOA_I32_F16",
+    "topk_ms": 41.586,
+    "alloc_ms": 0.378,
+    "pack_ms": 0.121,
+    "total_ms": 41.74,
+    "peak_vram_mb": 970.9,
+    "slab_mb": 1.639,
+    "compression_x": 1519.2
+  },
+  {
+    "policy": "nucleus_budget",
+    "wire_format": "V2_PACKED_U32",
+    "topk_ms": 41.603,
+    "alloc_ms": 0.375,
+    "pack_ms": 0.114,
+    "total_ms": 41.694,
+    "peak_vram_mb": 969.8,
+    "slab_mb": 1.114,
+    "compression_x": 2234.1
+  },
+  {
+    "policy": "fixed_topk",
+    "wire_format": "V1_SOA_I32_F16",
+    "topk_ms": 41.715,
+    "alloc_ms": 0.014,
+    "pack_ms": 0.12,
+    "total_ms": 41.452,
+    "peak_vram_mb": 970.9,
+    "slab_mb": 1.639,
+    "compression_x": 1519.2
+  },
+  {
+    "policy": "fixed_topk",
+    "wire_format": "V2_PACKED_U32",
+    "topk_ms": 41.784,
+    "alloc_ms": 0.013,
+    "pack_ms": 0.115,
+    "total_ms": 41.509,
+    "peak_vram_mb": 969.8,
+    "slab_mb": 1.114,
+    "compression_x": 2234.1
+  }
+]

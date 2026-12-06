@@ -1,0 +1,98 @@
+[
+  {
+    "mode": "pinned",
+    "queue_depth": 1,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.376,
+    "sup_tok_per_s": 653867.2,
+    "consumer_wait_ms": 0.273,
+    "producer_wait_ms": 3.573,
+    "transfer_ms": 0.072,
+    "effective_gbps": 22.86
+  },
+  {
+    "mode": "p2p",
+    "queue_depth": 1,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.375,
+    "sup_tok_per_s": 655205.4,
+    "consumer_wait_ms": 0.353,
+    "producer_wait_ms": 3.947,
+    "transfer_ms": 0.076,
+    "effective_gbps": 21.63
+  },
+  {
+    "mode": "pinned",
+    "queue_depth": 2,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.376,
+    "sup_tok_per_s": 653589.2,
+    "consumer_wait_ms": 0.266,
+    "producer_wait_ms": 3.175,
+    "transfer_ms": 0.074,
+    "effective_gbps": 22.12
+  },
+  {
+    "mode": "p2p",
+    "queue_depth": 2,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.375,
+    "sup_tok_per_s": 655791.6,
+    "consumer_wait_ms": 0.266,
+    "producer_wait_ms": 3.516,
+    "transfer_ms": 0.096,
+    "effective_gbps": 17.09
+  },
+  {
+    "mode": "pinned",
+    "queue_depth": 4,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.376,
+    "sup_tok_per_s": 654267.5,
+    "consumer_wait_ms": 0.266,
+    "producer_wait_ms": 2.348,
+    "transfer_ms": 0.073,
+    "effective_gbps": 22.46
+  },
+  {
+    "mode": "p2p",
+    "queue_depth": 4,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.375,
+    "sup_tok_per_s": 655141.0,
+    "consumer_wait_ms": 0.267,
+    "producer_wait_ms": 2.705,
+    "transfer_ms": 0.109,
+    "effective_gbps": 14.96
+  },
+  {
+    "mode": "pinned",
+    "queue_depth": 8,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.375,
+    "sup_tok_per_s": 654686.1,
+    "consumer_wait_ms": 0.266,
+    "producer_wait_ms": 0.714,
+    "transfer_ms": 0.065,
+    "effective_gbps": 25.29
+  },
+  {
+    "mode": "p2p",
+    "queue_depth": 8,
+    "batches": 30,
+    "slab_mb": 1.639,
+    "wall_s": 0.373,
+    "sup_tok_per_s": 658768.6,
+    "consumer_wait_ms": 0.265,
+    "producer_wait_ms": 1.049,
+    "transfer_ms": 0.083,
+    "effective_gbps": 19.79
+  }
+]

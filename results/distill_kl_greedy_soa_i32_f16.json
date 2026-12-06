@@ -1,0 +1,23 @@
+{
+  "student": "Qwen/Qwen3-0.6B",
+  "teacher": "Qwen/Qwen3-1.7B",
+  "allocator": "kl_greedy",
+  "wire_format": "soa_i32_f16",
+  "avg_k": 32,
+  "steps": 30,
+  "sup_tok_per_s": 4200.7,
+  "avg_bytes_per_batch": 177749.3,
+  "peak_student_vram_mb": 10839.4,
+  "train_loss_start": 0.06482,
+  "train_loss_end": 0.05611,
+  "pre_eval": {
+    "val_full_kl": 0.0568987517815575,
+    "val_ce": 0.269625311729892,
+    "val_ppl": 1.3094737529754639
+  },
+  "post_eval": {
+    "val_full_kl": 0.026746155164919176,
+    "val_ce": 0.28238582397734024,
+    "val_ppl": 1.3262903690338135
+  }
+}
